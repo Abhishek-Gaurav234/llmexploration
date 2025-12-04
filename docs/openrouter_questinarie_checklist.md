@@ -1,8 +1,4 @@
-I'll elaborate on the API Endpoint Requirements section with more technical details:
-
-```markdown name=OpenRouter-API-Integration-Checklist.md
-
-## 3. API Endpoint Requirements
+## API Endpoint Requirements
 
 ### Endpoint Configuration
 
